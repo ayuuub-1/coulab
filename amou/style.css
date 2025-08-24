@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+      background-color: color-mix(in oklab, #10002b 50%, #350758);
+ 
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: -25px auto 0px auto;
+    max-width: 1200px;
+}
+
+.navbar ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+.navbar a{
+    text-decoration: none;
+    color: #fff;
+}
+.navbar a:hover{
+    color: aqua;
+}
+.logo{
+    width: 150px;
+}
+
+hr{
+    opacity: 10%;
+    margin-top: -35px;
+}
+ .text{
+    display: block;
+    color: snow;
+    margin-top: 150px;
+    margin-left: 390px;
+    font-size: 20px;
+    text-indent: -100px;
+
+ }
+ .imge{
+     width: 400px;
+     margin-top: -180px;
+     margin-left: 950px;   
+ }
+
+ .name{
+    margin-left: -100px;
+    margin-bottom: 5px;
+ }
+
+ .para{
+    color: #fff;
+    margin-top: 20px;
+    margin-left: 200px;
+ }
+ .arrow{
+    width: 70px;
+     transform: translateX(6.5rem) translateY(-26.5rem);
+    margin-right: 400px;
+ }
+
+ button{
+    width: 100px;
+    height: 30px;
+    background: #00adb5; 
+    color: #fff;
+    border: 2px solid #002ab5;
+    border-radius: 20px;
+
+ }
+ button:hover{
+    background: #00b7ff;
+ }
+ .btn{
+    
+    margin-top: -470px;
+    margin-left: 250px;
+    
+ }
+ .btn :hover{
+   
+    filter: drop-shadow(0 0 2px #fffdef);
+ }
+ .btn a{
+    text-decoration: none;
+    color: #fff;
+ }
